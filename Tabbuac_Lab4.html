@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC TAC TOE</title>
+    <style>
+        body {
+            background-color: #6594B1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .title {
+            color: #213C51;
+            margin-bottom: 20px;
+        }
+
+        .bts {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .bt1, .bt2, .bt3 {
+            display: flex;
+            justify-content: center;
+            margin: 6px 0;
+        }
+
+        button {
+            width: 100px;
+            height: 100px;
+            font-size: 24px;
+            margin: 0 5px;
+            background-color: #DDAED3;
+            border-color:#213C51;
+            border-style: solid;
+            border-radius: 10px;
+            border-top-color: #213C51;
+            transition: background-color 0.3s, transform 0.2s;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background-color: #213C51;
+        }
+
+        .reset button {
+            width: 120px; 
+            height: 30px; 
+            font-size: 12px;
+            background-color: #213C51;
+            color: #DDAED3;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">
+        <h1><b>TIC-TAC-TOE </b></h1>
+    </div>
+
+    <div class="bts">
+        <div class="bt1">
+            <button>X</button>
+            <button>O</button>
+            <button>X</button>
+        </div>
+        <div class="bt2">
+            <button>X</button>
+            <button>O</button>
+            <button>X</button>
+        </div>
+        <div class="bt3">
+            <button>X</button>
+            <button>O</button>
+            <button>X</button>
+        </div>
+    </div>
+
+    <div class="reset">
+        <button><b>Reset Game</b></button>
+    </div>
+</body>
+</html>
